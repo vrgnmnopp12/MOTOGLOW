@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>MOTOGLOW | Clean • Shine • Care</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins', Arial, sans-serif;
+    background:#eaf8ff;
+    color:#333;
+}
+
+/* HEADER */
+.hero{
+    background:linear-gradient(135deg,#6fdcff,#b3ecff);
+    padding:80px 20px;
+    text-align:center;
+    color:#fff;
+}
+.hero h1{
+    font-size:3rem;
+    letter-spacing:4px;
+}
+.hero p{
+    margin:10px 0;
+}
+.hero .btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 35px;
+    background:#fff;
+    color:#2aa9e0;
+    border-radius:40px;
+    font-weight:bold;
+    text-decoration:none;
+    transition:0.3s;
+}
+.hero .btn:hover{
+    background:#2aa9e0;
+    color:#fff;
+}
+
+/* SECTION */
+section{
+    padding:60px 20px;
+    text-align:center;
+}
+h2{
+    color:#2aa9e0;
+    margin-bottom:20px;
+}
+
+/* ABOUT */
+.about-box{
+    max-width:750px;
+    margin:auto;
+    background:#fff;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* WHY */
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    max-width:900px;
+    margin:auto;
+}
+.card{
+    background:#ffffff;
+    padding:25px;
+    border-radius:25px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.08);
+    font-weight:bold;
+}
+.card span{
+    display:block;
+    font-weight:normal;
+    margin-top:6px;
+}
+
+/* SERVICES */
+.services ul{
+    list-style:none;
+    max-width:420px;
+    margin:auto;
+    padding:0;
+}
+.services li{
+    background:#dff5ff;
+    margin:12px 0;
+    padding:15px;
+    border-radius:20px;
+    font-weight:bold;
+}
+
+/* BOOKING */
+.booking{
+    background:linear-gradient(135deg,#9ee7ff,#e8faff);
+}
+.booking a{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 35px;
+    background:#2aa9e0;
+    color:#fff;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:bold;
+}
+.booking a:hover{
+    background:#1c8fc1;
+}
+
+/* FOOTER */
+footer{
+    background:#2aa9e0;
+    color:#fff;
+    padding:15px;
+    text-align:center;
+}
+
+/* ILLUSTRATION */
+.illustration{
+    font-size:60px;
+    margin-bottom:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="illustration">🛵✨</div>
+    <h1>MOTOGLOW</h1>
+    <p><strong>Clean • Shine • Care</strong></p>
+    <p>Biar Motor Selalu Kinclong,<br>Gaya Makin Nongkrong!</p>
+    <a href="#booking" class="btn">Booking Sekarang</a>
+</div>
+
+<!-- ABOUT -->
+<section>
+    <h2>About Us</h2>
+    <div class="about-box">
+        <p>
+            <strong>MOTOGLOW</strong> adalah tempat cuci motor modern yang bikin
+            motormu balik kinclong tanpa ribet!
+        </p>
+        <p>
+            Kami pakai sabun ramah lingkungan, alat efisien,
+            dan tenaga profesional yang teliti.
+        </p>
+        <p>
+            Hasilnya? Motor bersih, mengilap, dan wangi
+            kayak baru keluar dealer ✨
+        </p>
+        <p>
+            Cocok buat kamu yang pengen tampil rapi, pede,
+            dan siap gas kapan aja!
+        </p>
+    </div>
+</section>
+
+<!-- WHY -->
+<section>
+    <h2>Kenapa Harus MOTOGLOW?</h2>
+    <div class="why-grid">
+        <div class="card">⚡ Cepat & Kinclong
+            <span>Cuci kilat, hasil maksimal</span>
+        </div>
+        <div class="card">💰 Harga Bersahabat
+            <span>Bersih nggak harus mahal</span>
+        </div>
+        <div class="card">🌱 Ramah Lingkungan
+            <span>Sabun aman & air hemat</span>
+        </div>
+        <div class="card">🤍 Tim Teliti & Ramah
+            <span>Motor diperlakukan seperti sendiri</span>
+        </div>
+        <div class="card">✨ Bonus Glow-Up
+            <span>Semir & wangi gratis</span>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+    <h2>Layanan Kami</h2>
+    <ul>
+        <li>🛵 Cuci Motor Standar</li>
+        <li>✨ Cuci Premium + Wax</li>
+        <li>🧼 Detailing Body</li>
+        <li>🌬️ Pengeringan & Pewangi</li>
+    </ul>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+    <div class="illustration">📲💦</div>
+    <h2>Siap Bikin Motor Kinclong?</h2>
+    <p>Booking sekarang dan rasakan sensasi motor glow-up ✨</p>
+    <a href="https://wa.me/6281525720046">Chat WhatsApp</a>
+	<br><br>
+
+<p><strong>Scan QR Code untuk Chat WhatsApp</strong></p>
+
+<img 
+    src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://wa.me/6281525720046"
+    alt="QR Code WhatsApp MOTOGLOW"
+    style="border-radius:20px; box-shadow:0 10px 20px rgba(0,0,0,0.2);"
+/>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 MOTOGLOW • Clean • Shine • Care
+</footer>
+
+</body>
+</html>
